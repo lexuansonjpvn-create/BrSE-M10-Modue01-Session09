@@ -9,7 +9,7 @@
     background: linear-gradient(180deg, #333333 0%, #090707 11.98%);
     padding: 20px 120px 0 118px;
     color: #FFFFFF;
-    overflow-x: hidden
+    overflow-x: hidden;
 }
 
 h2{
@@ -53,7 +53,7 @@ p{
 .navbar a {
     color: #FFFFFF;
     text-decoration: none;
-    font-width: 500;
+    font-weight: 500;
     font-size: 14px;
 }
 
@@ -193,7 +193,7 @@ hr {
   width: 35.48px;
   height: 36.59px;
   border-radius: 50%;
-  motion-rotation: 32.92deg;
+  transform: rotate(32.92deg);
 }
 .sparkle--top-left {
   top: 5px;
@@ -453,7 +453,7 @@ hr {
 
 /* Responsive */
 @media (max-width: 1200px) {
-  .cards-grid {
+  .cars-grid {
     flex-direction: column;
   }
 
